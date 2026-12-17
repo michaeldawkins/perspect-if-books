@@ -2,7 +2,7 @@
 
 The home for Michael J. Dawkins' books, written together with Claude. Every draft, interview and decision lives here, with full history.
 
-Part of the Perspect-IF ecosystem: see the hub at [michaeldawkins/perspect-if](https://github.com/michaeldawkins/perspect-if), especially [what it already is](https://github.com/michaeldawkins/perspect-if/blob/main/what-it-already-is.md).
+Part of the ecosystem: the hub is [michaeldawkins/ecosystem-hub](https://github.com/michaeldawkins/ecosystem-hub) (private), which holds the one current map and this project's card at `passports/perspect-if-books.md`. The vision the books express lives in [michaeldawkins/perspect-if](https://github.com/michaeldawkins/perspect-if) (private), especially [what it already is](https://github.com/michaeldawkins/perspect-if/blob/main/what-it-already-is.md).
 
 ## The books
 
