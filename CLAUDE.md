@@ -20,7 +20,8 @@ This repo holds Michael's books. Read `README.md` first, then the interview log 
 Files under any `sources/` folder are snapshots, kept exactly as found. Never edit them. New writing goes in new files. `SOURCES.md` says where each came from and which copy is the live one.
 
 ## The rest of the system
-- **perspect-if** (GitHub): the hub and vision. The books express Perspect-IF; each book states which version of the Perspect-IF vision it reflects.
+- **ecosystem-hub** (GitHub, private): the hub. The one current map of every project, with this project's card at `passports/perspect-if-books.md`. Handover briefs for this project live there, never in this public repository. When this project's status, offers or needs change, propose an update to its card through a pull request in the hub.
+- **perspect-if** (GitHub): the vision. The books express Perspect-IF; each book states which version of the Perspect-IF vision it reflects.
 - **agentic-os** (GitHub): the operating system and the master narrative. Its nightly build owns `docs/master-narrative-v0.1.md`; the copy here is a snapshot.
 - **Claude Vault** (Obsidian, Michael's laptop): the original book folders and his life context (`memory/context/`: age-anchored timeline, seven lives, Interview A, voice profile).
 - **Google Drive / Dropbox:** older drafts. Snapshots are in `sources/`.
